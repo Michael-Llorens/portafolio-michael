@@ -14,6 +14,10 @@ document.addEventListener("DOMContentLoaded", function() {
     // Mostrar popup al hacer clic en la imagen de perfil
     if (profilePic) {
         profilePic.addEventListener("click", () => {
+            // La foto grande solo se descarga cuando se abre el popup
+            if (popupImg && !popupImg.getAttribute("src") && popupImg.dataset.src) {
+                popupImg.setAttribute("src", popupImg.dataset.src);
+            }
             popup.classList.remove("hidden");
             // Mejorar accesibilidad - atrapar el foco
             document.body.style.overflow = "hidden";
