@@ -15,7 +15,7 @@
         "experiencia_titulo": "Experiencia",
         "experiencia_puesto_metalogic": "Desarrollador web freelance y fundador",
         "experiencia_fecha_metalogic": "Agosto 2023 - Actualidad",
-        "experiencia_descripcion_metalogic": "Trabajo como freelance desde agosto de 2023 y, desde septiembre de 2026, con mi marca MetaLogic. Desarrollo software de gestión y webs para negocios locales: una aplicación de facturación que usan 4 clientes, un gestor de mesas para hostelería cuya versión anterior se usa en un restaurante y webs con Astro. Me encargo del desarrollo, las pruebas, el despliegue en Vercel y el soporte al cliente.",
+        "experiencia_descripcion_metalogic": "Trabajo como freelance desde agosto de 2023 y, desde septiembre de 2026, con mi marca MetaLogic. Desarrollo software de gestión y webs para negocios locales: una aplicación de facturación que usan 4 clientes, un gestor de mesas para hostelería en uso en dos clientes (versión anterior; versión actual en pruebas) y webs con Astro. Me encargo del desarrollo, las pruebas, el despliegue en Vercel y el soporte al cliente.",
         "experiencia_puesto_beply": "Desarrollador Web Full Stack (Prácticas)",
         "experiencia_fecha_beply": "Marzo 2026 - Mayo 2026",
         "experiencia_descripcion_beply": "Prácticas en la web corporativa de la empresa con Vue 3 y Astro: migración de páginas de Nuxt a Astro, componentes reutilizables y optimización de imágenes. También desarrollé, por encargo de la empresa, la web de una asesoría energética (Astro y Vue 3). Trabajo en equipo con Git, ramas y pull requests.",
@@ -54,8 +54,8 @@
         "proyecto_facturacion_estado": "MetaLogic · En uso",
         "proyecto_facturacion_descripcion": "Aplicación de facturación para pequeños negocios que usan 4 clientes: un autónomo del taxi, una empresa de construcción y dos de carpintería metálica. Desarrollada con Vue 3 y con pruebas automáticas con Vitest.",
         "proyecto_gestor_titulo": "Gestor de mesas para hostelería",
-        "proyecto_gestor_estado": "MetaLogic · En uso (versión anterior) · v3 en pruebas",
-        "proyecto_gestor_descripcion": "Mesas, pedidos, productos y roles: el PC de barra es el sistema central y los móviles de los camareros (Android, como app web) se conectan por la WiFi del local. Electron, React, TypeScript y SQLite. 154 pruebas unitarias con el runner de Node.js y pruebas end-to-end con Electron real, hechas con asistencia de IA (Claude Code). Una versión anterior se usa en un restaurante desde octubre de 2026; la versión 3 está en pruebas."
+        "proyecto_gestor_estado": "MetaLogic · En uso en dos clientes (versión anterior) · versión actual en pruebas",
+        "proyecto_gestor_descripcion": "Mesas, pedidos, productos y roles: el PC de barra es el sistema central y los móviles de los camareros (Android, como app web) se conectan por la WiFi del local. Electron, React, TypeScript y SQLite. 154 pruebas unitarias con el test runner de Node.js, hechas con asistencia de IA. En uso en dos clientes (versión anterior); versión actual en pruebas."
     },
     "en": {
         "nombre": "Michael Llorens Barberà",
@@ -73,7 +73,7 @@
         "experiencia_titulo": "Experience",
         "experiencia_puesto_metalogic": "Freelance Web Developer & Founder",
         "experiencia_fecha_metalogic": "August 2023 - Present",
-        "experiencia_descripcion_metalogic": "I have worked as a freelancer since August 2023 and, since September 2026, under my own brand, MetaLogic. I build management software and websites for local businesses: an invoicing app used by 4 clients, a table manager for restaurants and bars whose earlier version is in use at a restaurant and websites built with Astro. I handle development, testing, deployment on Vercel and customer support.",
+        "experiencia_descripcion_metalogic": "I have worked as a freelancer since August 2023 and, since September 2026, under my own brand, MetaLogic. I build management software and websites for local businesses: an invoicing app used by 4 clients, a table manager for restaurants and bars in use by two clients (earlier version; current version in testing) and websites built with Astro. I handle development, testing, deployment on Vercel and customer support.",
         "experiencia_puesto_beply": "Full Stack Web Developer (Internship)",
         "experiencia_fecha_beply": "March 2026 - May 2026",
         "experiencia_descripcion_beply": "Internship on the company's corporate website with Vue 3 and Astro: migrating pages from Nuxt to Astro, reusable components and image optimization. I also built, commissioned by the company, the website of an energy consultancy (Astro and Vue 3). Teamwork with Git, branches and pull requests.",
@@ -112,7 +112,7 @@
         "proyecto_facturacion_estado": "MetaLogic · In use",
         "proyecto_facturacion_descripcion": "Invoicing app for small businesses, used by 4 clients: a self-employed taxi driver, a construction company and two metal carpentry companies. Built with Vue 3 and automated tests with Vitest.",
         "proyecto_gestor_titulo": "Table manager for restaurants and bars",
-        "proyecto_gestor_estado": "MetaLogic · In use (earlier version) · v3 in testing",
-        "proyecto_gestor_descripcion": "Tables, orders, products and roles: the bar PC is the central system and the waiters' phones (Android, as a web app) connect over the venue's WiFi. Electron, React, TypeScript and SQLite. 154 unit tests with the Node.js test runner and end-to-end tests with real Electron, built with AI assistance (Claude Code). An earlier version has been in use at a restaurant since October 2026; version 3 is in testing."
+        "proyecto_gestor_estado": "MetaLogic · In use by two clients (earlier version) · current version in testing",
+        "proyecto_gestor_descripcion": "Tables, orders, products and roles: the bar PC is the central system and the waiters' phones (Android, as a web app) connect over the venue's WiFi. Electron, React, TypeScript and SQLite. 154 unit tests with the Node.js test runner, built with AI assistance. In use by two clients (earlier version); current version in testing."
     }
 }
