@@ -89,10 +89,7 @@
         <section class="about separating-line">
             <h2 data-i18n="sobre_mi_titulo">Sobre mí</h2>
             <p data-i18n="sobre_mi_texto1">
-                Soy Michael Llorens, Desarrollador Web Full Stack, Técnico Superior en Desarrollo de Aplicaciones Web (DAW)
-                y en Desarrollo de Aplicaciones Multiplataforma (DAM). Mi trayectoria combina
-                experiencia práctica en empresas tecnológicas con la fundación de <strong>MetaLogic</strong>, mi propia
-                agencia de diseño web y SEO, desde donde desarrollo proyectos full-stack reales para clientes.
+                Soy Michael Llorens, Desarrollador Web Full Stack, Técnico Superior en Desarrollo de Aplicaciones Web (DAW) y en Desarrollo de Aplicaciones Multiplataforma (DAM). Mi trayectoria combina experiencia práctica en empresas tecnológicas con la fundación de <strong>MetaLogic</strong>, mi marca de desarrollo web y software a medida, desde donde desarrollo proyectos reales para clientes.
             </p>
             <p data-i18n="sobre_mi_texto2">
                 Mi stack actual incluye JavaScript/TypeScript, React, Next.js, Vue y Astro en el frontend, Node.js y
@@ -187,7 +184,7 @@
                         <span class="date-badge" data-i18n="experiencia_fecha_metalogic">Agosto 2023 - Actualidad</span>
                     </div>
                     <p class="job-description" data-i18n="experiencia_descripcion_metalogic">
-                        Trabajo como freelance desde agosto de 2023 y, desde septiembre de 2026, con mi marca MetaLogic. Desarrollo webs a medida para negocios locales con Astro, React y Vue 3, orientadas a rendimiento (Core Web Vitals) y posicionamiento en buscadores, implemento funcionalidades backend con Node.js y Express, y gestiono bases de datos (MySQL, MongoDB). Me encargo de todo el ciclo: UX/UI, desarrollo, SEO técnico y local, e integración de APIs externas.
+                        Trabajo como freelance desde agosto de 2023 y, desde septiembre de 2026, con mi marca MetaLogic. Desarrollo software de gestión y webs para negocios locales: una aplicación de facturación que usan 4 clientes, un gestor de mesas que mis clientes usan en un restaurante y webs con Astro, React y Vue 3. Me encargo del desarrollo, las pruebas, el despliegue en Vercel y el soporte al cliente.
                     </p>
                     <div class="experience-links">
                         <a href="https://metalogic.vercel.app" target="_blank" rel="noopener noreferrer"
@@ -252,6 +249,51 @@
                         aria-hidden="true"></i></button>
 
                 <ul class="carousel" id="projectCarousel">
+                    <!-- Aplicación de facturación (MetaLogic, 4 clientes) -->
+                    <li class="project-card">
+                        <div class="project-info">
+                            <div class="project-header">
+                                <div class="project-icon"><i class="fa-solid fa-file-invoice" aria-hidden="true"></i></div>
+                                <div>
+                                    <h3 data-i18n="proyecto_facturacion_titulo">Aplicación de facturación</h3>
+                                    <span class="project-status status-ok" data-i18n="proyecto_facturacion_estado">MetaLogic · En uso</span>
+                                </div>
+                            </div>
+                            <p class="project-description" data-i18n="proyecto_facturacion_descripcion">Aplicación de facturación para pequeños negocios que usan 4 clientes: un autónomo del taxi, una empresa de construcción y dos de carpintería metálica. Desarrollada con Vue 3 y con pruebas automáticas con Vitest.</p>
+                            <div class="project-tags">
+                                <span class="badge" title="Vue 3"><i class="fa-brands fa-vuejs" aria-hidden="true"></i></span>
+                                <span class="badge" title="Vitest"><i class="fa-solid fa-vial" aria-hidden="true"></i></span>
+                            </div>
+                        </div>
+                        <div class="project-image">
+                            <img src="img/proyecto-facturacion.webp" width="800" height="500" loading="lazy" decoding="async"
+                                alt="Imagen de la aplicación de facturación: Vue 3 y Vitest">
+                        </div>
+                    </li>
+
+                    <!-- Gestor de mesas para hostelería (MetaLogic) -->
+                    <li class="project-card">
+                        <div class="project-info">
+                            <div class="project-header">
+                                <div class="project-icon"><i class="fa-solid fa-utensils" aria-hidden="true"></i></div>
+                                <div>
+                                    <h3 data-i18n="proyecto_gestor_titulo">Gestor de mesas para hostelería</h3>
+                                    <span class="project-status status-ok" data-i18n="proyecto_gestor_estado">MetaLogic · En producción</span>
+                                </div>
+                            </div>
+                            <p class="project-description" data-i18n="proyecto_gestor_descripcion">Mesas, pedidos, productos y roles: PC de barra y móviles Android de los camareros sincronizados en tiempo real por WiFi local, con app de escritorio en Electron. La versión 3.1.0 pasó 61/61 tests automáticos y 2 end-to-end. En producción en un restaurante desde octubre de 2026.</p>
+                            <div class="project-tags">
+                                <span class="badge" title="Electron"><i class="fa-solid fa-desktop" aria-hidden="true"></i></span>
+                                <span class="badge" title="Android"><i class="fa-brands fa-android" aria-hidden="true"></i></span>
+                                <span class="badge" title="61/61 tests"><i class="fa-solid fa-vial" aria-hidden="true"></i></span>
+                            </div>
+                        </div>
+                        <div class="project-image">
+                            <img src="img/proyecto-gestor-mesas.webp" width="800" height="500" loading="lazy" decoding="async"
+                                alt="Imagen del gestor de mesas: PC de barra y móviles Android sincronizados por WiFi local">
+                        </div>
+                    </li>
+
                     <!-- Gestión para restaurante (cliente real de MetaLogic) -->
                     <li class="project-card">
                         <div class="project-info">

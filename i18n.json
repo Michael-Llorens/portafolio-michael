@@ -4,7 +4,7 @@
         "ver-cv": "Ver CV",
         "profesion": "Desarrollador Web Full Stack | Fundador de MetaLogic",
         "sobre_mi_titulo": "Sobre mí",
-        "sobre_mi_texto1": "Soy Michael Llorens, Desarrollador Web Full Stack, Técnico Superior en Desarrollo de Aplicaciones Web (DAW) y en Desarrollo de Aplicaciones Multiplataforma (DAM). Mi trayectoria combina experiencia práctica en empresas tecnológicas con la fundación de MetaLogic, mi propia agencia de diseño web y SEO, desde donde desarrollo proyectos full-stack reales para clientes.",
+        "sobre_mi_texto1": "Soy Michael Llorens, Desarrollador Web Full Stack, Técnico Superior en Desarrollo de Aplicaciones Web (DAW) y en Desarrollo de Aplicaciones Multiplataforma (DAM). Mi trayectoria combina experiencia práctica en empresas tecnológicas con la fundación de <strong>MetaLogic</strong>, mi marca de desarrollo web y software a medida, desde donde desarrollo proyectos reales para clientes.",
         "sobre_mi_texto2": "Mi stack actual incluye JavaScript/TypeScript, React, Next.js, Vue y Astro en el frontend, Node.js y Spring Boot en el backend, y MongoDB/MySQL para gestión de datos. Tengo experiencia en desarrollo full-stack para clientes reales y despliegue en Vercel. Durante mi formación en DAM, adquirí bases sólidas en programación orientada a objetos, desarrollo multiplataforma (Android, C++, Python) y arquitectura de software que complementan mi especialización web actual.",
         "sobre_mi_texto3": "Actualmente compagino el desarrollo de proyectos a través de MetaLogic con la búsqueda de nuevas oportunidades profesionales donde pueda seguir creciendo como desarrollador full-stack. Mi enfoque es crear soluciones eficientes, mantenibles y centradas en la experiencia del usuario, aprendiendo continuamente de cada proyecto y desafío técnico.",
         "tecnologias_titulo": "Tecnologías",
@@ -15,7 +15,7 @@
         "experiencia_titulo": "Experiencia",
         "experiencia_puesto_metalogic": "Desarrollador web freelance y fundador",
         "experiencia_fecha_metalogic": "Agosto 2023 - Actualidad",
-        "experiencia_descripcion_metalogic": "Trabajo como freelance desde agosto de 2023 y, desde septiembre de 2026, con mi marca MetaLogic. Desarrollo webs a medida para negocios locales con Astro, React y Vue 3, orientadas a rendimiento (Core Web Vitals) y posicionamiento en buscadores, implemento funcionalidades backend con Node.js y Express, y gestiono bases de datos (MySQL, MongoDB). Me encargo de todo el ciclo: UX/UI, desarrollo, SEO técnico y local, e integración de APIs externas.",
+        "experiencia_descripcion_metalogic": "Trabajo como freelance desde agosto de 2023 y, desde septiembre de 2026, con mi marca MetaLogic. Desarrollo software de gestión y webs para negocios locales: una aplicación de facturación que usan 4 clientes, un gestor de mesas que mis clientes usan en un restaurante y webs con Astro, React y Vue 3. Me encargo del desarrollo, las pruebas, el despliegue en Vercel y el soporte al cliente.",
         "experiencia_puesto_beply": "Desarrollador Web Full Stack (Prácticas)",
         "experiencia_fecha_beply": "Marzo 2026 - Mayo 2026",
         "experiencia_descripcion_beply": "Desarrollo y mantenimiento de aplicaciones web en un entorno real de trabajo, participando en la implementación de funcionalidades, refactorización de componentes y apoyo en tareas de frontend y backend. Colaboración con el equipo para mejorar la calidad del código, la estabilidad de las aplicaciones y la experiencia de usuario.",
@@ -49,14 +49,20 @@
         "proyecto_taxi_descripcion": "Web rápida y ligera para un servicio de taxi local, con calculadora de tarifas en tiempo real, reserva por WhatsApp y SEO local.",
         "proyecto_clinica_titulo": "Web para una clínica veterinaria",
         "proyecto_clinica_estado": "MetaLogic · En producción",
-        "proyecto_clinica_descripcion": "Página web local para una clínica veterinaria, con diseño responsive, SEO y contacto directo por WhatsApp para agilizar la atención a los clientes."
+        "proyecto_clinica_descripcion": "Página web local para una clínica veterinaria, con diseño responsive, SEO y contacto directo por WhatsApp para agilizar la atención a los clientes.",
+        "proyecto_facturacion_titulo": "Aplicación de facturación",
+        "proyecto_facturacion_estado": "MetaLogic · En uso",
+        "proyecto_facturacion_descripcion": "Aplicación de facturación para pequeños negocios que usan 4 clientes: un autónomo del taxi, una empresa de construcción y dos de carpintería metálica. Desarrollada con Vue 3 y con pruebas automáticas con Vitest.",
+        "proyecto_gestor_titulo": "Gestor de mesas para hostelería",
+        "proyecto_gestor_estado": "MetaLogic · En producción",
+        "proyecto_gestor_descripcion": "Mesas, pedidos, productos y roles: PC de barra y móviles Android de los camareros sincronizados en tiempo real por WiFi local, con app de escritorio en Electron. La versión 3.1.0 pasó 61/61 tests automáticos y 2 end-to-end. En producción en un restaurante desde octubre de 2026."
     },
     "en": {
         "nombre": "Michael Llorens Barberà",
         "ver-cv": "See CV",
         "profesion": "Full Stack Web Developer | Founder of MetaLogic",
         "sobre_mi_titulo": "About Me",
-        "sobre_mi_texto1": "I'm Michael Llorens, a Full Stack Web Developer, Higher Technician in Web Application Development (DAW) and in Multiplatform Application Development (DAM). My trajectory combines practical experience in technology companies with founding MetaLogic, my own web design and SEO agency, where I build real full-stack projects for clients.",
+        "sobre_mi_texto1": "I’m Michael Llorens, a Full Stack Web Developer, Higher Technician in Web Application Development (DAW) and in Multiplatform Application Development (DAM). My trajectory combines practical experience in technology companies with founding MetaLogic, my own web and custom software brand, where I build real projects for clients.",
         "sobre_mi_texto2": "My current stack includes JavaScript/TypeScript, React, Next.js, Vue, and Astro on the frontend, Node.js and Spring Boot on the backend, and MongoDB/MySQL for data management. I have experience in full-stack development for real clients and deployment on Vercel. During my DAM training, I acquired solid foundations in object-oriented programming, multiplatform development (Android, C++, Python), and software architecture that complement my current web specialization.",
         "sobre_mi_texto3": "I currently combine building projects through MetaLogic with the search for new professional opportunities where I can continue growing as a full-stack developer. My approach is to create efficient, maintainable solutions centered on user experience, continuously learning from each project and technical challenge.",
         "tecnologias_titulo": "Technologies",
@@ -67,7 +73,7 @@
         "experiencia_titulo": "Experience",
         "experiencia_puesto_metalogic": "Freelance Web Developer & Founder",
         "experiencia_fecha_metalogic": "August 2023 - Present",
-        "experiencia_descripcion_metalogic": "I have worked as a freelancer since August 2023 and, since September 2026, under my own brand, MetaLogic. I build custom websites for local businesses with Astro, React and Vue 3, focused on performance (Core Web Vitals) and search visibility, implement backend features with Node.js and Express, and manage databases (MySQL, MongoDB). I handle the full cycle: UX/UI, development, technical and local SEO, and external API integration.",
+        "experiencia_descripcion_metalogic": "I have worked as a freelancer since August 2023 and, since September 2026, under my own brand, MetaLogic. I build management software and websites for local businesses: an invoicing app used by 4 clients, a table manager my clients use at a restaurant, and websites with Astro, React and Vue 3. I handle development, testing, deployment on Vercel and customer support.",
         "experiencia_puesto_beply": "Full Stack Web Developer (Internship)",
         "experiencia_fecha_beply": "March 2026 - May 2026",
         "experiencia_descripcion_beply": "Development and maintenance of web applications in a real work environment, participating in feature implementation, component refactoring, and support in frontend and backend tasks. Collaboration with the team to improve code quality, application stability, and user experience.",
@@ -101,6 +107,12 @@
         "proyecto_taxi_descripcion": "Fast, lightweight website for a local taxi service, with a real-time fare calculator, WhatsApp booking and local SEO.",
         "proyecto_clinica_titulo": "Website for a veterinary clinic",
         "proyecto_clinica_estado": "MetaLogic · In production",
-        "proyecto_clinica_descripcion": "Local website for a veterinary clinic, with responsive design, SEO and direct WhatsApp contact to speed up customer service."
+        "proyecto_clinica_descripcion": "Local website for a veterinary clinic, with responsive design, SEO and direct WhatsApp contact to speed up customer service.",
+        "proyecto_facturacion_titulo": "Invoicing app",
+        "proyecto_facturacion_estado": "MetaLogic · In use",
+        "proyecto_facturacion_descripcion": "Invoicing app for small businesses, used by 4 clients: a self-employed taxi driver, a construction company and two metal carpentry companies. Built with Vue 3 and automated tests with Vitest.",
+        "proyecto_gestor_titulo": "Table manager for restaurants and bars",
+        "proyecto_gestor_estado": "MetaLogic · In production",
+        "proyecto_gestor_descripcion": "Tables, orders, products and roles: a bar PC and the waiters’ Android phones synced in real time over local WiFi, with an Electron desktop app. Version 3.1.0 passed 61/61 automated tests and 2 end-to-end tests. In production at a restaurant since October 2026."
     }
 }
