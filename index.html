@@ -10,8 +10,7 @@
     <link rel="stylesheet" href="styles.css">
     <!-- Font Awesome para iconos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Favicon (añade tu favicon en la carpeta img) -->
-    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 </head>
 
 <body class="light-theme">
@@ -19,7 +18,7 @@
         <!-- Header / Profile Section -->
         <header class="profile">
             <div class="profile-image">
-                <img src="img/Foto-Michael.jpg" alt="Foto de perfil de Michael Llorens" id="profilePic">
+                <img src="img/foto-michael-400.jpg" width="400" height="400" alt="Foto de perfil de Michael Llorens" id="profilePic">
             </div>
             <!-- Controles de tema e idioma -->
             <div class="settings-controls">
@@ -83,7 +82,7 @@
         <!-- Enlarged image (popup) -->
         <div id="popup" class="popup hidden" role="dialog" aria-modal="true" aria-label="Foto ampliada">
             <span id="closePopup" class="close" aria-label="Cerrar">&times;</span>
-            <img src="img/Foto-Michael.jpg" alt="Foto ampliada de Michael Llorens" class="popup-img">
+            <img data-src="img/foto-michael.jpg" alt="Foto ampliada de Michael Llorens" class="popup-img">
         </div>
 
         <!-- About Me Section -->
@@ -183,17 +182,13 @@
                     <div class="experience-header">
                         <div>
                             <h3>MetaLogic</h3>
-                            <p class="job-title" data-i18n="experiencia_puesto_metalogic">Fundador y Desarrollador Web
+                            <p class="job-title" data-i18n="experiencia_puesto_metalogic">Desarrollador web freelance y fundador
                             </p>
                         </div>
                         <span class="date-badge" data-i18n="experiencia_fecha_metalogic">Agosto 2023 - Actualidad</span>
                     </div>
                     <p class="job-description" data-i18n="experiencia_descripcion_metalogic">
-                        Fundador de MetaLogic, agencia de diseño web y SEO. Desarrollo sitios a medida con Astro,
-                        React y Vue orientados a rendimiento (Core Web Vitals) y posicionamiento en buscadores,
-                        implemento funcionalidades backend con Node.js y Express, y gestiono bases de datos (MySQL,
-                        MongoDB). Me encargo de todo el ciclo: UX/UI, desarrollo, SEO técnico y local, e integración de
-                        APIs externas.
+                        Trabajo como freelance desde agosto de 2023 y, desde septiembre de 2026, con mi marca MetaLogic. Desarrollo webs a medida para negocios locales con Astro, React y Vue 3, orientadas a rendimiento (Core Web Vitals) y posicionamiento en buscadores, implemento funcionalidades backend con Node.js y Express, y gestiono bases de datos (MySQL, MongoDB). Me encargo de todo el ciclo: UX/UI, desarrollo, SEO técnico y local, e integración de APIs externas.
                     </p>
                     <div class="experience-links">
                         <a href="https://metalogic.vercel.app" target="_blank" rel="noopener noreferrer"
@@ -261,176 +256,139 @@
                         aria-hidden="true"></i></button>
 
                 <ul class="carousel" id="projectCarousel">
-                    <!-- EL BUEY MADURADO (PRIMERO) -->
+                    <!-- Gestión para restaurante (cliente real de MetaLogic) -->
                     <li class="project-card">
                         <div class="project-info">
                             <div class="project-header">
                                 <div class="project-icon"><i class="fa-solid fa-utensils" aria-hidden="true"></i></div>
                                 <div>
-                                    <h3>El Buey Madurado</h3>
-                                    <span class="project-status"
-                                        style="color: #27be01; font-size: 0.85em; font-weight: 500;">En
-                                        Producción</span>
+                                    <h3 data-i18n="proyecto_restaurante_titulo">Gestión para un restaurante</h3>
+                                    <span class="project-status status-ok" data-i18n="proyecto_restaurante_estado">MetaLogic · En producción</span>
                                 </div>
                             </div>
-                            <p class="project-description">Proyecto web en producción. Parte pública totalmente funcional y accesible. Desarrollando panel de administración para gestionar contenidos, usuarios y configuraciones internas.</p>
+                            <p class="project-description" data-i18n="proyecto_restaurante_descripcion">Web y sistema de
+                                pedidos para un restaurante, cliente real: carta digital, pedidos online con pago, vista de
+                                cocina y panel de administración. La parte pública está en producción; el panel de
+                                administración sigue en desarrollo.</p>
                             <div class="project-tags">
-                                <span class="badge"><i class="fa-brands fa-react" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-leaf" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-brands fa-node" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-wind" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-key" aria-hidden="true"></i></span>
-                            </div>
-                            <div class="project-links">
-                                <!-- GitHub -->
-                                <a href="https://github.com/Michael-Llorens/el-bueymadurado" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-small btn-outline"
-                                    aria-label="Ver código en GitHub">
-                                    <i class="fa-solid fa-link" aria-hidden="true"></i>
-                                </a>
-
-                                <!-- Web oficial -->
-                                <a href="https://www.restauranteelbueymadurado.com/" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-small btn-outline"
-                                    aria-label="Ver página web del proyecto">
-                                    <i class="fa-solid fa-globe" aria-hidden="true"></i>
-                                </a>
+                                <span class="badge" title="React / Next.js"><i class="fa-brands fa-react" aria-hidden="true"></i></span>
+                                <span class="badge" title="TypeScript"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                                <span class="badge" title="Node.js"><i class="fa-brands fa-node" aria-hidden="true"></i></span>
+                                <span class="badge" title="MongoDB"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+                                <span class="badge" title="Tailwind CSS"><i class="fa-solid fa-wind" aria-hidden="true"></i></span>
+                                <span class="badge" title="Stripe"><i class="fa-brands fa-stripe-s" aria-hidden="true"></i></span>
                             </div>
                         </div>
                         <div class="project-image">
-                            <img src="img/buey-madurado.png" alt="Sistema de gestión de restaurante El Buey Madurado">
+                            <img src="img/proyecto-restaurante.webp" width="800" height="500" loading="lazy" decoding="async"
+                                alt="Proyecto de gestión para restaurante: carta digital, pedidos online, cocina y administración">
                         </div>
                     </li>
 
-                    <!-- BEPLY (MetaLogic) -->
+                    <!-- Web corporativa de Beply (prácticas en Beply) -->
                     <li class="project-card">
                         <div class="project-info">
                             <div class="project-header">
                                 <div class="project-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
                                 <div>
-                                    <h3>Beply</h3>
-                                    <span class="project-status"
-                                        style="color: #27be01; font-size: 0.85em; font-weight: 500;">En
-                                        Producción</span>
+                                    <h3 data-i18n="proyecto_beply_titulo">Web corporativa de Beply</h3>
+                                    <span class="project-status status-practicas" data-i18n="proyecto_beply_estado">Prácticas en Beply</span>
                                 </div>
                             </div>
-                            <p class="project-description" data-i18n="proyecto_beply_descripcion">Web corporativa
-                                para Beply, un ERP en la nube para pymes y autónomos. Decenas de páginas optimizadas
-                                para SEO, con integraciones de ecommerce. Desarrollada bajo mi marca MetaLogic.</p>
+                            <p class="project-description" data-i18n="proyecto_beply_descripcion">Durante mis prácticas en
+                                Beply (marzo–mayo 2026) trabajé en la web corporativa de la empresa, un ERP en la nube para
+                                pymes y autónomos: refactorización por componentes y creación de componentes reutilizables
+                                (cabeceras de sección y variantes de acordeón de preguntas frecuentes).</p>
                             <div class="project-tags">
-                                <span class="badge"><i class="fa-solid fa-rocket" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-brands fa-vuejs" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-wind" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
+                                <span class="badge" title="Astro"><i class="fa-solid fa-rocket" aria-hidden="true"></i></span>
+                                <span class="badge" title="Vue 3"><i class="fa-brands fa-vuejs" aria-hidden="true"></i></span>
+                                <span class="badge" title="SEO"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
                             </div>
                             <div class="project-links">
                                 <a href="https://beply.es" target="_blank" rel="noopener noreferrer"
-                                    class="btn btn-small btn-outline" aria-label="Ver página web del proyecto">
+                                    class="btn btn-small btn-outline" aria-label="Ver la web de Beply">
                                     <i class="fa-solid fa-globe" aria-hidden="true"></i>
                                 </a>
                             </div>
                         </div>
                         <div class="project-image">
-                            <img src="img/beply.png" alt="Captura de pantalla de la web de Beply">
+                            <img src="img/beply.webp" width="800" height="500" loading="lazy" decoding="async"
+                                alt="Captura de la web corporativa de Beply">
                         </div>
                     </li>
 
-                    <!-- TAXI XÀTIVA (MetaLogic) -->
+                    <!-- Web de una asesoría energética (prácticas en Beply) -->
+                    <li class="project-card">
+                        <div class="project-info">
+                            <div class="project-header">
+                                <div class="project-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+                                <div>
+                                    <h3 data-i18n="proyecto_energia_titulo">Web de una asesoría energética</h3>
+                                    <span class="project-status status-practicas" data-i18n="proyecto_energia_estado">Prácticas en Beply</span>
+                                </div>
+                            </div>
+                            <p class="project-description" data-i18n="proyecto_energia_descripcion">Proyecto de Beply para un
+                                cliente de la empresa en el que participé durante mis prácticas: web corporativa con
+                                calculadora de ahorro interactiva.</p>
+                            <div class="project-tags">
+                                <span class="badge" title="Astro"><i class="fa-solid fa-rocket" aria-hidden="true"></i></span>
+                                <span class="badge" title="Vue 3"><i class="fa-brands fa-vuejs" aria-hidden="true"></i></span>
+                                <span class="badge" title="Calculadora"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span>
+                            </div>
+                        </div>
+                        <div class="project-image">
+                            <img src="img/web-asesoria-energetica.webp" width="800" height="500" loading="lazy" decoding="async"
+                                alt="Captura de la web de una asesoría energética, con el logotipo difuminado">
+                        </div>
+                    </li>
+
+                    <!-- Web para un autónomo del taxi (cliente de MetaLogic) -->
                     <li class="project-card">
                         <div class="project-info">
                             <div class="project-header">
                                 <div class="project-icon"><i class="fa-solid fa-taxi" aria-hidden="true"></i></div>
                                 <div>
-                                    <h3>Taxi Xàtiva</h3>
-                                    <span class="project-status"
-                                        style="color: #27be01; font-size: 0.85em; font-weight: 500;">En
-                                        Producción</span>
+                                    <h3 data-i18n="proyecto_taxi_titulo">Web para un autónomo del taxi</h3>
+                                    <span class="project-status status-ok" data-i18n="proyecto_taxi_estado">MetaLogic · En producción</span>
                                 </div>
                             </div>
-                            <p class="project-description" data-i18n="proyecto_taxixativa_descripcion">Web rápida y
-                                ligera para un servicio de taxi local, con calculadora de tarifas en tiempo real y SEO
-                                local optimizado para captar clientes en Xàtiva. Desarrollada bajo mi marca MetaLogic.
-                            </p>
+                            <p class="project-description" data-i18n="proyecto_taxi_descripcion">Web rápida y ligera para
+                                un servicio de taxi local, con calculadora de tarifas en tiempo real, reserva por WhatsApp y
+                                SEO local.</p>
                             <div class="project-tags">
-                                <span class="badge"><i class="fa-solid fa-rocket" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://taxixativa.es" target="_blank" rel="noopener noreferrer"
-                                    class="btn btn-small btn-outline" aria-label="Ver página web del proyecto">
-                                    <i class="fa-solid fa-globe" aria-hidden="true"></i>
-                                </a>
+                                <span class="badge" title="Astro"><i class="fa-solid fa-rocket" aria-hidden="true"></i></span>
+                                <span class="badge" title="Calculadora de tarifas"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span>
+                                <span class="badge" title="SEO local"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
                             </div>
                         </div>
                         <div class="project-image">
-                            <img src="img/taxi-xativa.png" alt="Captura de pantalla de la web de Taxi Xàtiva">
+                            <img src="img/web-servicio-taxi.webp" width="800" height="500" loading="lazy" decoding="async"
+                                alt="Captura de la web de un servicio de taxi, con el logotipo y el teléfono difuminados">
                         </div>
                     </li>
 
-                    <!-- CLÍNICA VETERINÀRIA LAURA SERRA (MetaLogic) -->
+                    <!-- Web para una clínica veterinaria (cliente de MetaLogic) -->
                     <li class="project-card">
                         <div class="project-info">
                             <div class="project-header">
                                 <div class="project-icon"><i class="fa-solid fa-paw" aria-hidden="true"></i></div>
                                 <div>
-                                    <h3>Clínica Laura Serra</h3>
-                                    <span class="project-status"
-                                        style="color: #27be01; font-size: 0.85em; font-weight: 500;">En
-                                        Producción</span>
+                                    <h3 data-i18n="proyecto_clinica_titulo">Web para una clínica veterinaria</h3>
+                                    <span class="project-status status-ok" data-i18n="proyecto_clinica_estado">MetaLogic · En producción</span>
                                 </div>
                             </div>
-                            <p class="project-description" data-i18n="proyecto_laura_serra_descripcion">Página web
-                                local para una clínica veterinaria, con diseño responsive, SEO y contacto directo por
-                                WhatsApp para agilizar la atención a los clientes. Desarrollada bajo mi marca
-                                MetaLogic.</p>
+                            <p class="project-description" data-i18n="proyecto_clinica_descripcion">Página web local para
+                                una clínica veterinaria, con diseño responsive, SEO y contacto directo por WhatsApp para
+                                agilizar la atención a los clientes.</p>
                             <div class="project-tags">
-                                <span class="badge"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://clinicalauraserra.com" target="_blank" rel="noopener noreferrer"
-                                    class="btn btn-small btn-outline" aria-label="Ver página web del proyecto">
-                                    <i class="fa-solid fa-globe" aria-hidden="true"></i>
-                                </a>
+                                <span class="badge" title="Astro"><i class="fa-solid fa-rocket" aria-hidden="true"></i></span>
+                                <span class="badge" title="Responsive"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></span>
+                                <span class="badge" title="SEO"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
                             </div>
                         </div>
                         <div class="project-image">
-                            <img src="img/laura-serra.png" alt="Captura de pantalla de la web de Clínica Veterinària Laura Serra">
-                        </div>
-                    </li>
-
-                    <!-- ONLLUM (MetaLogic) -->
-                    <li class="project-card">
-                        <div class="project-info">
-                            <div class="project-header">
-                                <div class="project-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
-                                <div>
-                                    <h3>Onllum</h3>
-                                    <span class="project-status"
-                                        style="color: #27be01; font-size: 0.85em; font-weight: 500;">En
-                                        Producción</span>
-                                </div>
-                            </div>
-                            <p class="project-description" data-i18n="proyecto_onllum_descripcion">Web corporativa
-                                para una asesoría energética, con calculadora de ahorro interactiva que genera leads
-                                cualificados para el negocio. Desarrollada bajo mi marca MetaLogic.</p>
-                            <div class="project-tags">
-                                <span class="badge"><i class="fa-solid fa-rocket" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-brands fa-vuejs" aria-hidden="true"></i></span>
-                                <span class="badge"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://onllum.es" target="_blank" rel="noopener noreferrer"
-                                    class="btn btn-small btn-outline" aria-label="Ver página web del proyecto">
-                                    <i class="fa-solid fa-globe" aria-hidden="true"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-image">
-                            <img src="img/onllum.png" alt="Captura de pantalla de la web de Onllum">
+                            <img src="img/web-clinica-veterinaria.webp" width="800" height="500" loading="lazy" decoding="async"
+                                alt="Captura de la web de una clínica veterinaria, con el nombre y la fachada difuminados">
                         </div>
                     </li>
 
@@ -458,7 +416,7 @@
                             </div>
                         </div>
                         <div class="project-image">
-                            <img src="img/goodfood.png" alt="Captura de pantalla de la aplicación GoodFood">
+                            <img src="img/goodfood.webp" loading="lazy" decoding="async" alt="Captura de pantalla de la aplicación GoodFood">
                         </div>
                     </li>
 
@@ -487,7 +445,7 @@
                             </div>
                         </div>
                         <div class="project-image">
-                            <img src="img/kinepolis.jpg" alt="Imagen del proyecto de venta de entradas de cine">
+                            <img src="img/cine.webp" loading="lazy" decoding="async" alt="Imagen del proyecto de venta de entradas de cine">
                         </div>
                     </li>
 
@@ -516,7 +474,7 @@
                             </div>
                         </div>
                         <div class="project-image">
-                            <img src="img/odoo.png" alt="Captura de pantalla del juego de robots en Odoo">
+                            <img src="img/odoo.webp" loading="lazy" decoding="async" alt="Captura de pantalla del juego de robots en Odoo">
                         </div>
                     </li>
 
@@ -543,7 +501,7 @@
                             </div>
                         </div>
                         <div class="project-image">
-                            <img src="img/juego-bolass.png" alt="Captura de pantalla del juego de bolas en Qt">
+                            <img src="img/juego-bolas.webp" loading="lazy" decoding="async" alt="Captura de pantalla del juego de bolas en Qt">
                         </div>
                     </li>
                 </ul>

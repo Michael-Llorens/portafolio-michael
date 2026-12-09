@@ -953,3 +953,17 @@ body *:not(script) {
     align-items: flex-end;
   }
 }
+
+/* Estado de cada proyecto (sustituye a los estilos en línea) */
+.project-status {
+  font-size: 0.85em;
+  font-weight: 500;
+}
+
+.project-status.status-ok {
+  color: #27be01;
+}
+
+.project-status.status-practicas {
+  color: #2f7fd1;
+}
